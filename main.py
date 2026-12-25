@@ -9,7 +9,7 @@ ENTRY = "I wasn't burning your breakfast; I was giving it a tan so it could fina
 
 
 def output_dir():
-    # Prefer the mounted /output; fall back to a local output/ folder.
+    # Prefer the platform output directory, fall back to a local one.
     out = "/output"
     try:
         os.makedirs(out, exist_ok=True)
